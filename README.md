@@ -1,27 +1,13 @@
-# [Joshua Jo]
+# Joshua Jo
 
-## Overview
+I build Python apps with FastAPI, PostgreSQL, and local language models. I'm interested in backend software and applied AI, and I'm open to graduate and entry-level engineering roles.
 
-Welcome to my GitHub repository! I am currently a dedicated computer science student at the University of Sydney, where I am actively engaged in learning and applying various concepts in software development. This space serves as a reflection of my journey as a developer and showcases my commitment to continuous improvement.
+## Featured projects
 
-## Academic Background
+- **[LLM Request Monitor](https://github.com/JoshuaJo1298/llm-request-monitor)** — A FastAPI and PostgreSQL dashboard for tracking model request volume, error rates, and p95 latency. It validates JSONL imports, handles duplicate requests, and includes integration tests and a reproducible incident demo.
+- **[JJsauces Support Ticket Triage](https://github.com/JoshuaJo1298/support-ticket-triage)** — A support queue for a fictional condiment shop. A local Qwen model suggests a category, and a reviewer can confirm or override it. The repository includes a 60-ticket benchmark comparing the original routing prompt with a keyword baseline.
 
-- 📚 **Education**: Pursuing a Bachelor's degree in Science with a major in Computer Science and minor in Economics at the University of Sydney.
+## Background
 
-## Technical Proficiency
-
-- 💻 **Languages**: Proficient in C, Python, Java.
-- 🌐 **Web Development**: Familiar with HTML, CSS, JavaScript.
-- 📊 **Algorithms & Data Structures**: Enthusiast with a focus on efficiency and optimization.
-
-## Current Projects
-
-- 🚀 [Project Name 1](link): A brief description of the project and its significance.
-- 💡 [Project Name 2](link): Another project highlighting versatility and skill set.
-
-## Career Goals
-
-My long-term aspirations revolve around contributing significantly to the tech industry. Here are some of my key goals:
-
-- 🌟 **Open Source Contribution
-
+- **University of Sydney** — Bachelor of Science studies, with a major in Computer Science and a minor in Economics.
+- **Languages and tools** — Python, Java, C, JavaScript, FastAPI, PostgreSQL, SQLite, and GitHub Actions.
